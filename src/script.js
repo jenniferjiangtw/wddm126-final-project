@@ -11,3 +11,5 @@ function calculateTotal(a, b) {
 }
 
 console.log(calculateTotal(5, 10));
+
+// console.log(projectTitle);
